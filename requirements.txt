@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+altair
+plotly
+pypdf
+python-docx
