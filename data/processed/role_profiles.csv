@@ -1,0 +1,379 @@
+﻿role,skill,share_%
+.NET Developer,.NET,71.5
+.NET Developer,SQL,65.5
+.NET Developer,ASP.NET,58.7
+.NET Developer,C#,58.7
+.NET Developer,HTML,41.1
+.NET Developer,SQL Server,40.1
+.NET Developer,Software Development,38.3
+.NET Developer,JavaScript,37.7
+.NET Developer,MVC,36.3
+.NET Developer,jQuery,34.3
+.NET Developer,CSS,31.3
+.NET Developer,English,23.8
+.NET Developer,XML,22.2
+.NET Developer,Web Services,20.8
+.NET Developer,AJAX,20.6
+Business Analyst,Business Analysis,59.1
+Business Analyst,Analysis,33.6
+Business Analyst,English,25.0
+Business Analyst,Communication,23.7
+Business Analyst,Software Development,23.7
+Business Analyst,Business Development,14.2
+Business Analyst,System Analysis,13.4
+Business Analyst,SRS,11.6
+Business Analyst,UML,11.6
+Business Analyst,ERP,11.6
+Business Analyst,Business Requirements,11.2
+Business Analyst,SQL,10.8
+Business Analyst,Business Process,10.3
+Business Analyst,Agile,9.9
+Business Analyst,Project Management,9.5
+Content Writer,English,68.9
+Content Writer,Communication,26.4
+Content Writer,Social Media,17.9
+Content Writer,SEO,15.1
+Content Writer,Marketing,14.2
+Content Writer,Technical Writing,12.3
+Content Writer,Content Management,11.3
+Content Writer,Proofreading,11.3
+Content Writer,Time Management,10.4
+Content Writer,Writer,9.4
+Content Writer,Copywriting,9.4
+Content Writer,PowerPoint,9.4
+Content Writer,Excel,8.5
+Content Writer,HTML,8.5
+Content Writer,Content Creation,7.5
+Customer Service / Support,English,66.3
+Customer Service / Support,Communication,37.0
+Customer Service / Support,Customer Service,30.0
+Customer Service / Support,Call Center,23.6
+Customer Service / Support,Problem Solving,14.4
+Customer Service / Support,CRM,12.5
+Customer Service / Support,VPN,9.0
+Customer Service / Support,Customer Support,7.8
+Customer Service / Support,Customer Inquiries,5.4
+Data / BI Analyst,SQL,35.3
+Data / BI Analyst,Analysis,32.3
+Data / BI Analyst,Data Analysis,28.0
+Data / BI Analyst,Business Intelligence,22.4
+Data / BI Analyst,Communication,18.5
+Data / BI Analyst,English,15.5
+Data / BI Analyst,ETL,12.9
+Data / BI Analyst,Data Modeling,12.1
+Data / BI Analyst,Oracle,11.2
+Data / BI Analyst,Data Warehousing,10.3
+Data / BI Analyst,Database,10.3
+Data / BI Analyst,Python,9.9
+Data / BI Analyst,Java,8.6
+Data / BI Analyst,Software Development,8.6
+Data / BI Analyst,Data Analytics,8.6
+Database Administrator,SQL,65.7
+Database Administrator,Database,59.9
+Database Administrator,Oracle,37.2
+Database Administrator,SQL Server,35.8
+Database Administrator,Database Administration,27.7
+Database Administrator,Performance Tuning,16.8
+Database Administrator,English,16.1
+Database Administrator,Communication,13.9
+Database Administrator,Database Management,13.9
+Database Administrator,Troubleshooting,13.9
+Database Administrator,Linux,13.1
+Database Administrator,Problem Solving,11.7
+Database Administrator,Technical Support,11.7
+Database Administrator,Database Design,10.9
+Database Administrator,Windows,9.5
+DevOps / Cloud Engineer,DevOps,47.5
+DevOps / Cloud Engineer,Cloud,39.4
+DevOps / Cloud Engineer,AWS,38.4
+DevOps / Cloud Engineer,Software Development,33.3
+DevOps / Cloud Engineer,Linux,27.3
+DevOps / Cloud Engineer,Azure,19.2
+DevOps / Cloud Engineer,Python,13.1
+DevOps / Cloud Engineer,Jenkins,10.1
+DevOps / Cloud Engineer,CI/CD,9.1
+DevOps / Cloud Engineer,Docker,9.1
+DevOps / Cloud Engineer,Software Engineering,8.1
+DevOps / Cloud Engineer,VMWare,8.1
+DevOps / Cloud Engineer,Agile,7.1
+DevOps / Cloud Engineer,Infrastructure,7.1
+DevOps / Cloud Engineer,English,7.1
+ERP / SAP Consultant,ERP,50.2
+ERP / SAP Consultant,SAP,27.8
+ERP / SAP Consultant,English,25.3
+ERP / SAP Consultant,Communication,24.2
+ERP / SAP Consultant,Dynamics,20.3
+ERP / SAP Consultant,SQL,18.9
+ERP / SAP Consultant,AX,12.1
+ERP / SAP Consultant,Oracle,11.7
+ERP / SAP Consultant,Accounting,11.4
+ERP / SAP Consultant,Finance,11.0
+ERP / SAP Consultant,SQL Server,10.7
+ERP / SAP Consultant,ABAP,9.6
+ERP / SAP Consultant,.NET,9.6
+ERP / SAP Consultant,CRM,8.5
+ERP / SAP Consultant,Problem Solving,8.2
+Graphic Designer,Illustrator,57.2
+Graphic Designer,Photoshop,53.1
+Graphic Designer,InDesign,27.7
+Graphic Designer,English,24.0
+Graphic Designer,Graphic Design,23.7
+Graphic Designer,Social Media,17.1
+Graphic Designer,Communication,14.8
+Graphic Designer,HTML,11.6
+Graphic Designer,Flash,10.9
+Graphic Designer,Typography,9.4
+Graphic Designer,Web Design,9.3
+Graphic Designer,Time Management,8.7
+Graphic Designer,CSS,8.6
+Graphic Designer,Dreamweaver,7.5
+Graphic Designer,Creative Suite,6.8
+IT Support / Systems Admin,English,27.9
+IT Support / Systems Admin,Technical Support,27.2
+IT Support / Systems Admin,Communication,25.2
+IT Support / Systems Admin,Troubleshooting,24.4
+IT Support / Systems Admin,CCNA,18.3
+IT Support / Systems Admin,Help desk,15.9
+IT Support / Systems Admin,Windows,14.8
+IT Support / Systems Admin,Computer Systems,12.6
+IT Support / Systems Admin,Operating Systems,12.4
+IT Support / Systems Admin,Computer Hardware,10.5
+IT Support / Systems Admin,Customer Service,9.7
+IT Support / Systems Admin,SQL,8.9
+IT Support / Systems Admin,Problem Solving,8.9
+IT Support / Systems Admin,LAN,7.9
+IT Support / Systems Admin,Linux,7.9
+Java Developer,Java,70.2
+Java Developer,SQL,41.2
+Java Developer,HTML,37.5
+Java Developer,JavaScript,36.1
+Java Developer,JSP,34.9
+Java Developer,Software Development,33.2
+Java Developer,Communication,30.1
+Java Developer,Web Services,29.8
+Java Developer,XML,27.3
+Java Developer,Spring,26.4
+Java Developer,CSS,25.6
+Java Developer,Oracle,25.0
+Java Developer,English,23.0
+Java Developer,Agile,22.7
+Java Developer,MySQL,22.7
+Marketing Manager,Marketing,55.5
+Marketing Manager,Communication,34.8
+Marketing Manager,Social Media,30.1
+Marketing Manager,English,27.0
+Marketing Manager,Marketing Strategies,22.3
+Marketing Manager,Market Research,19.1
+Marketing Manager,Business Development,18.0
+Marketing Manager,Product Development,12.5
+Marketing Manager,Marketing Campaigns,12.1
+Marketing Manager,Marketing Materials,12.1
+Marketing Manager,Digital Marketing,11.7
+Marketing Manager,Direct Marketing,9.0
+Marketing Manager,CRM,8.6
+Marketing Manager,Forecasting,8.6
+Marketing Manager,Strategic Partnership,8.2
+Marketing Specialist,Marketing,48.4
+Marketing Specialist,English,40.8
+Marketing Specialist,Communication,29.4
+Marketing Specialist,Social Media,27.4
+Marketing Specialist,Market Research,16.4
+Marketing Specialist,Marketing Campaigns,14.9
+Marketing Specialist,Digital Marketing,14.9
+Marketing Specialist,Public Relations,8.7
+Marketing Specialist,Marketing Materials,8.7
+Marketing Specialist,Advertising,8.3
+Marketing Specialist,Facebook,6.7
+Marketing Specialist,Marketing Strategies,6.7
+Marketing Specialist,Newsletters,5.7
+Marketing Specialist,Advertising Campaigns,5.6
+Marketing Specialist,Excel,5.2
+Mobile Developer,Android,53.4
+Mobile Developer,API,40.5
+Mobile Developer,Software Development,27.1
+Mobile Developer,Objective C,26.0
+Mobile Developer,SDK,25.1
+Mobile Developer,Java,23.2
+Mobile Developer,JSON,21.7
+Mobile Developer,Mobile Development,20.4
+Mobile Developer,HTML,18.7
+Mobile Developer,UI,17.8
+Mobile Developer,Communication,17.7
+Mobile Developer,Web Services,17.2
+Mobile Developer,XML,15.7
+Mobile Developer,English,15.5
+Mobile Developer,Git,15.1
+Motion / Video Designer,Photoshop,39.5
+Motion / Video Designer,Illustrator,34.0
+Motion / Video Designer,English,25.9
+Motion / Video Designer,After Effects,25.3
+Motion / Video Designer,Graphic Design,13.0
+Motion / Video Designer,Maya,12.3
+Motion / Video Designer,Communication,11.7
+Motion / Video Designer,InDesign,9.3
+Motion / Video Designer,Flash,8.6
+Motion / Video Designer,Typography,8.0
+Motion / Video Designer,AutoCAD,6.8
+Motion / Video Designer,Marketing,6.8
+Motion / Video Designer,Time Management,6.2
+Motion / Video Designer,Post-Production,5.6
+Motion / Video Designer,Problem Solving,5.6
+Network / Security Engineer,CCNA,26.8
+Network / Security Engineer,Cisco,25.0
+Network / Security Engineer,Networking,24.1
+Network / Security Engineer,Communication,23.2
+Network / Security Engineer,Network,22.8
+Network / Security Engineer,Security,22.8
+Network / Security Engineer,CCNP,21.9
+Network / Security Engineer,Network Security,15.6
+Network / Security Engineer,firewalls,14.7
+Network / Security Engineer,English,14.7
+Network / Security Engineer,Troubleshooting,13.8
+Network / Security Engineer,Network Administration,12.1
+Network / Security Engineer,WAN,10.7
+Network / Security Engineer,LAN,10.3
+Network / Security Engineer,VPN,9.8
+PHP / Back-End Developer,PHP,63.8
+PHP / Back-End Developer,HTML,53.0
+PHP / Back-End Developer,CSS,51.5
+PHP / Back-End Developer,JavaScript,50.8
+PHP / Back-End Developer,MySQL,44.4
+PHP / Back-End Developer,jQuery,35.5
+PHP / Back-End Developer,Software Development,35.5
+PHP / Back-End Developer,Laravel,24.7
+PHP / Back-End Developer,API,23.7
+PHP / Back-End Developer,Git,23.2
+PHP / Back-End Developer,AJAX,19.5
+PHP / Back-End Developer,MVC,18.8
+PHP / Back-End Developer,Front-End Development,16.9
+PHP / Back-End Developer,Back-End Development,15.7
+PHP / Back-End Developer,Communication,14.5
+Project / Product Manager,Project Management,40.7
+Project / Product Manager,Communication,29.0
+Project / Product Manager,English,24.2
+Project / Product Manager,Product Management,18.9
+Project / Product Manager,Agile,17.8
+Project / Product Manager,Software Development,16.8
+Project / Product Manager,PMP,16.0
+Project / Product Manager,Marketing,13.0
+Project / Product Manager,Problem Solving,12.5
+Project / Product Manager,Product Owner,7.2
+Project / Product Manager,Scrum,6.6
+Project / Product Manager,Business Analysis,6.1
+Project / Product Manager,Market Research,5.9
+Project / Product Manager,Timelines,5.9
+Project / Product Manager,Time Management,5.3
+QA / Software Tester,Software Testing,33.1
+QA / Software Tester,English,31.4
+QA / Software Tester,Quality Assurance,29.7
+QA / Software Tester,Communication,25.8
+QA / Software Tester,Software Development,24.7
+QA / Software Tester,Agile,21.9
+QA / Software Tester,Testing,21.4
+QA / Software Tester,Quality Control,20.3
+QA / Software Tester,Problem Solving,13.6
+QA / Software Tester,ISTQB,12.8
+QA / Software Tester,QA,10.8
+QA / Software Tester,SQL,10.3
+QA / Software Tester,Regression Testing,9.4
+QA / Software Tester,Test Case,8.6
+QA / Software Tester,Usability,8.6
+SEO / Digital Marketing,Social Media,64.9
+SEO / Digital Marketing,Digital Marketing,47.8
+SEO / Digital Marketing,SEO,47.3
+SEO / Digital Marketing,Marketing,43.9
+SEO / Digital Marketing,English,40.1
+SEO / Digital Marketing,Facebook,29.9
+SEO / Digital Marketing,Communication,26.6
+SEO / Digital Marketing,Analytics,23.7
+SEO / Digital Marketing,Marketing Campaigns,23.6
+SEO / Digital Marketing,Online Marketing,21.9
+SEO / Digital Marketing,AdWords,21.2
+SEO / Digital Marketing,SEM,14.9
+SEO / Digital Marketing,Search Engine Optimization,14.7
+SEO / Digital Marketing,LinkedIn,13.7
+SEO / Digital Marketing,Advertising Campaigns,13.3
+Sales / Business Development,English,36.7
+Sales / Business Development,Communication,29.0
+Sales / Business Development,Sales,22.2
+Sales / Business Development,Business Development,12.4
+Sales / Business Development,Customer Service,12.3
+Sales / Business Development,Sales Target,12.0
+Sales / Business Development,Marketing,9.5
+Sales / Business Development,CRM,6.9
+Sales / Business Development,Account Management,6.5
+Sales / Business Development,Sales engineer,5.7
+Sales / Business Development,Time Management,5.5
+Social Media Specialist,Social Media,94.8
+Social Media Specialist,English,52.4
+Social Media Specialist,Facebook,46.5
+Social Media Specialist,Communication,37.9
+Social Media Specialist,Media Strategy,37.0
+Social Media Specialist,Social Media Strategy,37.0
+Social Media Specialist,Marketing,34.9
+Social Media Specialist,YouTube,29.3
+Social Media Specialist,Social Media Marketing,27.0
+Social Media Specialist,Instagram,24.7
+Social Media Specialist,SEO,24.0
+Social Media Specialist,Digital Marketing,19.0
+Social Media Specialist,Online Marketing,18.8
+Social Media Specialist,Pinterest,18.8
+Social Media Specialist,Benchmarking,17.5
+Software Engineer / Developer,Software Development,31.4
+Software Engineer / Developer,SQL,30.9
+Software Engineer / Developer,Communication,23.8
+Software Engineer / Developer,English,23.3
+Software Engineer / Developer,HTML,22.3
+Software Engineer / Developer,C#,20.2
+Software Engineer / Developer,.NET,19.7
+Software Engineer / Developer,JavaScript,19.6
+Software Engineer / Developer,CSS,19.2
+Software Engineer / Developer,ASP.NET,16.0
+Software Engineer / Developer,SQL Server,14.3
+Software Engineer / Developer,jQuery,11.7
+Software Engineer / Developer,Java,11.4
+Software Engineer / Developer,XML,11.3
+Software Engineer / Developer,Problem Solving,10.9
+Systems / Technical Engineer,English,26.5
+Systems / Technical Engineer,Communication,24.6
+Systems / Technical Engineer,Troubleshooting,11.3
+Systems / Technical Engineer,SQL,11.2
+Systems / Technical Engineer,Linux,10.4
+Systems / Technical Engineer,AutoCAD,7.4
+Systems / Technical Engineer,Software Development,6.9
+Systems / Technical Engineer,Technical Support,6.6
+Systems / Technical Engineer,Quality Assurance,6.3
+Systems / Technical Engineer,Windows,5.6
+Systems / Technical Engineer,Project Management,5.4
+Systems / Technical Engineer,Quality Control,5.1
+Systems / Technical Engineer,CCNA,5.0
+UI/UX Designer,CSS,68.9
+UI/UX Designer,HTML,68.6
+UI/UX Designer,UI,68.0
+UI/UX Designer,UX,49.7
+UI/UX Designer,Photoshop,49.1
+UI/UX Designer,JavaScript,48.6
+UI/UX Designer,jQuery,46.6
+UI/UX Designer,Illustrator,37.7
+UI/UX Designer,UI/UX,32.3
+UI/UX Designer,User Experience,25.7
+UI/UX Designer,Bootstrap,23.1
+UI/UX Designer,Front-End Development,22.0
+UI/UX Designer,English,17.1
+UI/UX Designer,Visual Design,16.9
+UI/UX Designer,Communication,16.9
+Web / Front-End Developer,HTML,73.2
+Web / Front-End Developer,CSS,69.0
+Web / Front-End Developer,JavaScript,50.5
+Web / Front-End Developer,jQuery,44.5
+Web / Front-End Developer,PHP,34.2
+Web / Front-End Developer,Front-End Development,25.3
+Web / Front-End Developer,Software Development,20.4
+Web / Front-End Developer,SQL,19.2
+Web / Front-End Developer,MySQL,18.1
+Web / Front-End Developer,AJAX,17.3
+Web / Front-End Developer,Photoshop,16.8
+Web / Front-End Developer,UI,16.6
+Web / Front-End Developer,English,16.3
+Web / Front-End Developer,WordPress,15.8
+Web / Front-End Developer,Web Development,15.6

@@ -1,0 +1,45 @@
+name: JobPulse model evaluation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "experiments/train_category_models.py"
+      - "experiments/evaluate_recommenders.py"
+      - "requirements.txt"
+      - "data/processed/dashboard_jobs.csv"
+      - "data/processed/job_skills.csv"
+      - ".github/workflows/model-evaluation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install scikit-learn scipy
+      - name: Train and evaluate category classifier
+        run: python experiments/train_category_models.py
+      - name: Evaluate recommendation engines
+        run: python experiments/evaluate_recommenders.py
+      - name: Upload measured results
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobpulse-evaluation-results
+          path: experiments/outputs/
+          if-no-files-found: error
+          retention-days: 30
